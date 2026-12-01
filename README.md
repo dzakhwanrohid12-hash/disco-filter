@@ -10,7 +10,7 @@ Filter kamera ala TikTok yang bereaksi pada **gestur tangan**, berjalan langsung
 
 ✨ **Orang selalu berada di depan efek.** Laser, petir, dan hati muncul di *belakang* tubuhmu berkat segmentasi orang (person segmentation), persis seperti filter aslinya.
 
-> 🔗 **Demo live:** `https://<username>.github.io/gesture-disco-filter/` (ganti dengan link GitHub Pages kamu)
+> 🔗 **Demo live:** `https://dzakhwanrohid12-hash.github.io/disco-filter/` 
 
 ---
 
