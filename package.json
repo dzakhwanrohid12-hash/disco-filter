@@ -1,0 +1,12 @@
+{
+  "name": "gesture-disco-filter",
+  "version": "1.0.0",
+  "description": "Filter gestur tangan real-time di browser: 👎 hujan petir, 🫶 love, 🤘 disko — orang tetap di depan efek.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/gestures.test.mjs"
+  },
+  "license": "MIT"
+}

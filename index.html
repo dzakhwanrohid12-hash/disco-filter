@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#07020f" />
+    <title>Gesture FX — Filter Gestur Real-time</title>
+    <meta
+      name="description"
+      content="Filter kamera real-time berbasis gestur tangan: 👎 hujan petir, 🫶 love, 🤘 disko. Berjalan di browser, tanpa install."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="stage-wrap">
+        <canvas id="stage" aria-label="Tampilan kamera dengan efek"></canvas>
+        <video id="video" playsinline muted autoplay></video>
+
+        <!-- HUD atas -->
+        <div class="top">
+          <div class="brand">
+            <span class="dot"></span><b>GESTURE</b>FX
+            <span id="status" data-kind="">—</span>
+          </div>
+          <div class="tools">
+            <button id="btn-hands" title="Tampilkan kerangka tangan (H)">
+              ✋
+            </button>
+            <button id="btn-quality" title="Kualitas (Q)">HD</button>
+            <button id="btn-full" title="Layar penuh (F)">⛶</button>
+          </div>
+        </div>
+
+        <div id="toast" class="toast" aria-live="polite"></div>
+        <div id="debug" hidden></div>
+
+        <!-- HUD bawah: petunjuk gestur -->
+      </div>
+
+      <!-- Layar pembuka -->
+      <section id="intro">
+        <div class="intro-card">
+          <div class="orb"></div>
+          <h1>Gesture<span>FX</span></h1>
+          <p class="sub">
+            Filter kamera real-time yang bereaksi pada gestur tanganmu.
+          </p>
+          <ul class="howto">
+            <li>
+              <b>👎</b><span>Jempol ke bawah</span><em>Hujan &amp; petir</em>
+            </li>
+            <li><b>🫶</b><span>Tangan bentuk hati</span><em>Hujan hati</em></li>
+            <li><b>🤘</b><span>Gestur metal</span><em>Lampu disko</em></li>
+          </ul>
+          <button id="start">Nyalakan Kamera</button>
+          <p id="intro-error" class="err"></p>
+          <p class="privacy">
+            🔒 Semua diproses di perangkatmu. Video tidak dikirim ke server mana
+            pun.
+          </p>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
